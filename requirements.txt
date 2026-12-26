@@ -1,0 +1,3 @@
+PyGetWindow
+pyttsx3
+mysql-connector-python
