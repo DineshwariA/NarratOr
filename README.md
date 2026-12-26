@@ -2,9 +2,7 @@
 You procrastinate. It narrates. (Windows)
 
 ## Run
-    pip install -r requirements.txt
-    python main.py track            # Ctrl+C to stop
-    python main.py replay --voice   # drop --voice for text only
+    python app.py
 
 ## Edit
 - config.py: apps in each category and private words
